@@ -1,0 +1,13 @@
+# JOBGUTS runtime
+# Python 3.12
+pandas>=2.2
+pyarrow>=16.0
+requests>=2.31
+tqdm>=4.66
+
+# Solar agent and Streamlit web application
+openai>=1.40
+streamlit>=1.36
+python-dotenv>=1.0
+networkx>=3.3
+plotly>=5.22
